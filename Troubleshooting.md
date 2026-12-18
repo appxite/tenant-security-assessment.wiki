@@ -1,14 +1,41 @@
-<html>
-<body>
-<!--StartFragment--><h2 dir="ltr" data-ck-s="0" data-ck-e="11" id="user-content-starting" class="epitaxy-document-heading" style="box-sizing: border-box; scrollbar-width: thin; app-region: initial; -electron-corner-smoothing: system-ui; border: 0px solid; margin: 0px; padding: 0px; font-size: 20.625px; font-weight: 600; text-wrap: balance; padding-inline: 0px; --_prose-role: 580; --_prose-held: &quot;wght&quot; calc(580 + 0 * 600),; --_prose-head-axis: &quot;wght&quot; calc(580 + 0 * 600), &quot;wght&quot; 540,; --_prose-head-weight: max(580, 600); --_prose-code-axes: &quot;wght&quot; calc(580 + 0 * 600), &quot;wght&quot; calc(580 + 0 * 600), &quot;wght&quot; 540, &quot;GRAD&quot; 0; --cds-font-axis-wght: &quot;wght&quot; calc(580 + 0 * 600), &quot;wght&quot; 540,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 540; font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Anthropic Ratio Fallback&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; margin-block: 0px; --_prose-h-space: 2.5; line-height: 1.25; min-width: 0px; text-rendering: optimizelegibility; unicode-bidi: plaintext; color: rgba(255, 255, 255, 0.93); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space-collapse: collapse; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Starting</h2><div class="relative prose-scroll overflow-visible" data-figure="" style="box-sizing: border-box; scrollbar-width: thin; app-region: initial; -electron-corner-smoothing: system-ui; border: 0px solid; margin: 0px; padding: 0px; margin-block: 10.005px 0px; overflow: visible; --_prose-table-line: var(--_prose-flat) 0px; --_prose-table-corner: var(--_prose-flat) 0px; --_prose-cell-line: var(--_prose-flat) var(--cds-border-line-muted,var(--cds-border)); --_prose-cell-fill: var(--_prose-flat) none; --_prose-cell-block: var(--_prose-flat) calc(.4375em + 1px); --_prose-cell-inline: var(--_prose-flat) 0px; --_prose-cell-gap: var(--_prose-flat) 1.5em; position: relative; min-width: 0px; text-rendering: optimizelegibility; width: auto; max-width: none; margin-inline: 0px -48px; display: flex; color: rgba(255, 255, 255, 0.93); font-family: ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, &quot;PingFang SC&quot;, &quot;PingFang TC&quot;, &quot;Hiragino Sans&quot;, &quot;Anthropic Ratio Fallback&quot;, &quot;Apple SD Gothic Neo&quot;, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(25, 25, 25); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div dir="ltr" class="epitaxy-table-scroll rounded border [&amp;&gt;table]:rounded-none [&amp;&gt;table]:border-0" style="box-sizing: border-box; scrollbar-width: thin; app-region: initial; -electron-corner-smoothing: system-ui; border: 1px solid rgba(255, 255, 255, 0.04); margin: 0px; padding: 0px; margin-block: 0px; border-radius: 8px; text-rendering: optimizelegibility; scrollbar-color: color(srgb 1 1 1 / 0.2) color(srgb 1 1 1 / 0.05); overflow: clip; width: fit-content; max-width: none; flex: 0 1 auto; min-width: 0px;">
-What you see | What to do
--- | --
-PowerShell 7 is required and was not found | Install PowerShell 7 and start again.
-MISSING  Azure CLI | Install Azure CLI, close the window and start again.
-The package is incomplete or This copy of the package is incomplete or was changed | Extract the whole zip again. Do not start the file from inside the zip.
-PowerShell says that scripts are disabled or not digitally signed | Unblock the zip in its Properties and extract it again. If your organization allows signed scripts only, you need a signed package.
-PowerShell is restricted on this computer | Use another computer, or ask your IT administrator to allow the package.
+## Starting
 
-</div></div><!--EndFragment-->
-</body>
-</html>
+| What you see | What to do |
+|---|---|
+| `PowerShell 7 is required and was not found` | Install PowerShell 7 and start again. |
+| `MISSING  Azure CLI` | Install Azure CLI, close the window and start again. |
+| `The package is incomplete` or `This copy of the package is incomplete or was changed` | Extract the whole zip again. Do not start the file from inside the zip. |
+| PowerShell says that scripts are disabled or not digitally signed | Unblock the zip in its Properties and extract it again. If your organization allows signed scripts only, you need a signed package. |
+| `PowerShell is restricted on this computer` | Use another computer, or ask your IT administrator to allow the package. |
+
+## Signing in
+
+| What you see | What to do |
+|---|---|
+| No sign-in window | Look behind the console window. Press **Esc**, then choose **B**. |
+| `This computer could not open a sign-in window, and device-code sign-in is not permitted` | Run the assessment on a workstation with a web browser. |
+| `That account does not belong to tenant ...` | Choose **R** and sign in with an account of the tenant that you typed. |
+| `A Conditional Access policy blocked the sign-in` | Use a device and network that your organization allows. |
+| `Azure CLI sign-in is restricted in this tenant` | Ask an administrator to allow the Microsoft Azure CLI application for your account. |
+| `Azure CLI could not obtain the Partner Center token` | The account has no Partner Center access or no MFA. Use another account, or choose **T** to assess the tenant alone. |
+
+## During and after the run
+
+| What you see | What to do |
+|---|---|
+| `The assessment did not finish` | Choose **R**. What was collected is kept, and the run continues there. |
+| The file name ends in `PARTIAL` | Normal for a CSP assessment and for a tenant without Entra ID P1 or P2. See [[The report]]. |
+| `The temporary sign-in folder could not be removed` | Start the assessment once more, or delete the folder that the message names. |
+| A proxy or firewall blocks the run | Allow the hosts listed on [[Sign-in]]. |
+
+## Exit codes of the launcher
+
+| Code | Meaning |
+|---|---|
+| 0 | A report was written. |
+| 1 | No report was written. |
+| 2 | PowerShell 7 was not found. |
+| 3 | The package is incomplete or a file was changed. |
+| 4 | PowerShell is restricted on this computer. |
+
+Reference: [Troubleshooting](https://github.com/appxite/tenant-security-assessment/blob/main/docs/REFERENCE.md#troubleshooting)
